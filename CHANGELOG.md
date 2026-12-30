@@ -3,6 +3,20 @@
 All notable changes to quill. The format follows Keep a Changelog; versions are `v0.y.z`
 for ever, and the on-disk format is versioned separately in `quill.format`.
 
+## v0.2.2 (2026-12-30)
+
+A patch release on `v0.2.1` that moves the pinned toolchain to go1.27.5. No Go source file changed, so the exported API, the
+behaviour of the library and the command, and the on-disk format `quill/1` are the same. Nothing needs migrating. A program that
+imports quill gets the standard-library fix from its own toolchain, so build it with go1.27.5 or later.
+
+### Entries
+
+- Security: the toolchain is go1.27.5, which fixes GO-2026-7038 (excessive memory use in `encoding/json`). govulncheck reports it
+  as reachable in quill on go1.27.3, and the `v0.2.1` archives were built with that version; use the `v0.2.2` archives instead.
+- Changed: documentation only. The practice deck, the build prompt and decision 56 now link to the public copy of the prompts and
+  manuals in [zxdev/audits](https://github.com/zxdev/audits).
+- Changed: CI uses `actions/setup-go` v7.1.0.
+
 ## v0.2.1 (2026-11-06)
 
 A patch release on `v0.2.0`: the exported API is unchanged (`go doc -all` of the root package is identical at both tags), and
