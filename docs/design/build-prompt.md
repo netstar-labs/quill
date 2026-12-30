@@ -3,7 +3,7 @@
 *A prompt for a Claude Code session that builds this repository. Read [scope.md](scope.md) (what to build),
 [review.md](review.md) (what the reference design does and what to leave behind) and
 [decisions.md](decisions.md) (the choices already made) first; this file says how. The repository has already
-been scaffolded from the house handbook's scaffold prompt (decision 56), and this build starts from that
+been scaffolded from the house [scaffold prompt](https://github.com/zxdev/audits/blob/v0.1.0/D3-scaffold.md) (decision 56), and this build starts from that
 scaffold.*
 
 ---
