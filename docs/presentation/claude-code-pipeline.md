@@ -41,8 +41,9 @@ way fluent output goes wrong, built backward from the mistake toward the check t
 > time every acknowledged record came back, in order, with no holes. One run lost a marker rename and the 27
 > records behind it; recovery found them again by parsing forward (decision 39). *Run, not recalled.*
 
-Source: `handbook/prompts/claude-code-reasoning.md`, byte-identical to this repo's `.claude/CLAUDE.md`
-(verified by `cmp`); `docs/audits/reference/power-loss.md`.
+Source: the Go manual in this repo's `.claude/CLAUDE.md` (not committed), published in a later, generalised
+version as [claude-code-reasoning-go.md](https://github.com/zxdev/audits/blob/v0.1.0/manuals/claude-code-reasoning-go.md);
+`docs/audits/reference/power-loss.md`.
 
 ---
 
@@ -62,7 +63,7 @@ the minimum that works.
 
 > **A dependency is never a silent `go.mod` edit.** It is a labeled, costed proposal. Quill's answer was none.
 
-Source: `handbook/agents/least-code.md`; `docs/design/audit-prompt.md` (each simplification names its rung);
+Source: [least-code.md](https://github.com/zxdev/audits/blob/v0.1.0/agents/least-code.md); `docs/design/audit-prompt.md` (each simplification names its rung);
 `docs/audits/passes/gap-audit.md`.
 
 ---
@@ -85,7 +86,7 @@ it.
 > Across the five sessions that built quill: **25 workflow runs** and **1,839 subagent transcripts**. Agents
 > made 94 % of the model calls.
 
-Source: `handbook/prompts/README.md`; the session transcripts (counted in [token-usage.md](token-usage.md)).
+Source: [the prompt set](https://github.com/zxdev/audits/blob/v0.1.0/README.md); the session transcripts (counted in [token-usage.md](token-usage.md)).
 
 ---
 
